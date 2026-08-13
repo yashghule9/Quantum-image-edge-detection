@@ -67,7 +67,7 @@ python scripts/verify_circuit_vs_classical.py --slow    # + ~1 min full toy pipe
 
 A readable, standalone script that runs the same circuit-vs-classical
 equivalence checks used across the test suite (NEQR, each Sec. 3.1 op,
-Table 1's neighbourhood gather, the gradient's DO/PA/AV composition, and
+Table 1's neighbourhood gather and the gradient's DO/PA/AV composition, and
 optionally the full six-step toy pipeline) with narrated pass/fail output.
 
 ## Running the benchmark
